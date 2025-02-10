@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A* vs Dijkstra's Algorithm</title>
+    <style>
+        /* General styling for the page */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+        }
+        
+        /* Container styling for centering content */
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Styling for headings */
+        h1, h2, h3 {
+            color: #333;
+        }
+
+        /* Table styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        /* Border and spacing for table cells */
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Main Title -->
+        <h1>A* vs Dijkstra's Algorithm: Which Performs Better for Pathfinding?</h1>
+        
+        <!-- Introduction -->
+        <p>
+            The A* Algorithm smartly reduces explored nodes through heuristics, 
+            while Dijkstra's Algorithm checks every possible path with a time complexity of O(V^2).
+        </p>
+        
+        <!-- Section: Core Mechanics -->
+        <h2>Core Mechanics</h2>
+        <p>
+            Dijkstra's algorithm finds the shortest path for all nodes with non-negative edge weights. 
+            A* uses a heuristic function to estimate cost and works efficiently on large graphs.
+        </p>
+        
+        <!-- Section: Key Differences -->
+        <h2>Key Differences</h2>
+        <table>
+            <tr>
+                <th>Characteristic</th>
+                <th>Dijkstra's Algorithm</th>
+                <th>A* Algorithm</th>
+            </tr>
+            <tr>
+                <td>Search Type</td>
+                <td>Uniform exploration</td>
+                <td>Informed search</td>
+            </tr>
+            <tr>
+                <td>Efficiency</td>
+                <td>Less efficient for large graphs</td>
+                <td>More efficient with a good heuristic</td>
+            </tr>
+        </table>
+        
+        <!-- Section: Performance Benchmarks -->
+        <h2>Performance Benchmarks</h2>
+        <p>
+            Dijkstra’s algorithm runs in O(V^2) or O((V + E) log V) complexity, while A* depends on heuristic quality.
+        </p>
+        
+        <!-- Section: Choosing the Right Algorithm -->
+        <h2>Choosing the Right Algorithm</h2>
+        <p>
+            Dijkstra's algorithm works best when optimality is required, 
+            while A* is preferred for large graphs where speed matters.
+        </p>
+        
+        <!-- External reference link -->
+        <p>
+            For more information, visit: 
+            <a href="https://www.geeksforgeeks.org/difference-between-dijkstras-algorithm-and-a-search-algorithm/">
+                GeeksforGeeks
+            </a>
+        </p>
+    </div>
+</body>
+</html>
