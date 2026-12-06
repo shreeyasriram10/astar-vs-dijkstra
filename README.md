@@ -20,4 +20,4 @@ Add runnable Python or JavaScript implementations on a grid, with a visualiser a
 
 Related: [Djikstra-s-vs-A](https://github.com/shreeyasriram10/Djikstra-s-vs-A) holds the longer article version.
 
-Built by [Shreeya S](https://github.com/shreeyasriram10). License: not yet specified.
+Built by [Shreeya S](https://github.com/shreeyasriram10). License: [MIT](LICENSE).
